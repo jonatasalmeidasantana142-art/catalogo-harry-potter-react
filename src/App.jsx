@@ -120,3 +120,9 @@ function App() {
 }
 
 export default App
+// Teste de reconhecimento do Git
+// Teste de reconhecimento do Git
+
+// Teste de reconhecimento do Git
+// Teste de reconhecimento do Git
+// TESTE GIT 123
